@@ -1,0 +1,5 @@
+*.cmd.log
+*.ext
+*.spice.raw
+.DS_Store
+Thumbs.db
